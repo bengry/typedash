@@ -67,8 +67,8 @@
     "type-fest": "^5.8.0"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@ls-lint/ls-lint": "^2.3.2",
     "@types/node": "^26.6.11",
     "@typescript/native": "npm:typescript@^7.0.2",
